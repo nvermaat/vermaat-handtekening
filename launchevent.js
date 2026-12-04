@@ -140,7 +140,6 @@ var NVSig = (function () {
     if (foot) {
       var co = trim(variant === "it" ? f.company2 : f.company);
       var meta = [];
-      if (trim(f.activity)) meta.push(esc(trim(f.activity)));
       if (kvk) meta.push("KVK " + esc(kvk));
       h += '<tr><td style="padding:12px 0 0 0;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;border-top:1px solid #e4e1d6;"><tr><td style="padding:10px 0 0 0;">';
       if (co) h += '<div style="' + F + 'font-size:12px;font-weight:bold;color:#0c0c0c;line-height:17px;">' + esc(co) + "</div>";
