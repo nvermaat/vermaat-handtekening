@@ -27,7 +27,13 @@ Voegt de Nico Vermaat e-mailhandtekening automatisch in bij elke nieuwe mail, en
 * Klassiek Outlook voor Windows (Microsoft 365, recente versie)
 * Outlook voor Mac (nieuwe Outlook)
 
-Niet in de Outlook app op telefoon of tablet. Daar gebruik je de WhatsApp tekstversie of de handtekening uit de app zelf.
+In de Outlook app op iPhone, iPad en Android werkt alleen het automatisch invoegen (bij een nieuwe mail en bij een ander Van-adres). Er is daar geen knop of paneel.
+
+Beperkingen op de telefoon:
+
+* Een alias of gedeelde mailbox als Van-adres wisselt de handtekening niet. Dat werkt alleen met aparte accounts, en de invoegtoepassing moet bij elk account geïnstalleerd zijn.
+* Een nieuwe mail via de deelknop van iOS krijgt geen handtekening.
+* Bij **Beantwoorden** onderaan een bericht zie je de handtekening pas als je het bericht schermvullend opent.
 
 Vereist een Microsoft 365 of Exchange Online mailbox.
 
